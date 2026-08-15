@@ -6495,6 +6495,7 @@ Bookmarks
 [BelleBytes OSINT Guide - Storm CTF](https://stormctf.ninja/ctf/blog/stormctf/bellebytes-osint-guide)
 
 [From Email Address to Phone Number: A New OSINT Approach - Martin Vigo - YouTube](https://www.youtube.com/watch?v=0c92l9v5Sns)
+[Xquik](https://github.com/Xquik-dev/x-twitter-scraper)
 
 </dl>
 
@@ -6520,7 +6521,7 @@ Bookmarks
 
 
 
-[JohnTheRipper](https://github.com/magnumripper/JohnTheRipper)
+[JohnTheRipper](https://github.com/openwall/john)
 
 [hashcat - advanced password recovery](https://hashcat.net/hashcat/)
 
